@@ -1,0 +1,418 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #444C55;
+        }
+
+
+        .container {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 20px;
+        }
+
+        header{
+            width: 100%;
+            height: 90px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.3);
+        }
+
+        .rogo{
+            display: flex;
+            align-items: center;
+            margin-left: 10%;
+            padding-top: 15px;
+        }
+
+        /* ハイロセクション */
+        .hero {
+            background: no-repeat center/100% url("../img/fastview.png");
+            padding: 150px 20px;
+        }
+
+        .hero-inner {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin-bottom: 20px;
+            color: #fefefe;
+            text-shadow: 1px 2px 3px#F7A4AE;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 24px;
+            margin-bottom: 30px;
+            color: #fefefe;
+            line-height: 1.8;
+        }
+
+        .btn-primary {
+            background-color: #F7A4AE;
+            color: white;
+            padding: 12px 40px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            display: inline-block;
+            text-decoration: none;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.3) ;
+        }
+
+        .btn-primary:hover {
+            background-color: #F7A4AE;
+        }
+
+        .hero-phones {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            perspective: 1000px;
+            img{
+                width: 150%;
+                height: 150%;
+            }
+        }
+
+
+        .phone {
+            width: 150px;
+            height: 300px;
+            background: #444C55;
+            border-radius: 40px;
+            padding: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            position: relative;
+        }
+
+        .phone:first-child {
+            transform: rotateY(-15deg) rotateZ(-5deg);
+        }
+
+        .phone:last-child {
+            transform: rotateY(15deg) rotateZ(5deg);
+        }
+
+        .phone::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 25px;
+            background: #444C55;
+            border-radius: 0 0 20px 20px;
+            z-index: 10;
+        }
+
+        .phone-screen {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #fce4ec 0%, #fff9c4 100%);
+            border-radius: 35px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: #444C55;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* 説明セクション */
+
+        .aboutcontainer {
+            max-width: 1200px;
+            margin: auto;
+            margin-top: 50px;
+            padding: 0 20px;
+        }
+        .about {
+            padding: 80px 20px;
+            background-color: #fff;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .about h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #444C55;
+        }
+
+        .about-text {
+            max-width: 700px;
+            margin: 0 auto;
+            color: #444C55;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        /* フィーチャーセクション */
+.features {
+    background-color: #fff7f8; /* 淡いピンク背景 */
+    padding: 100px 20px;
+}
+
+.features h2 {
+    font-size: 24px;
+    color: #444C55;
+    margin-bottom: 80px;
+}
+
+.middl{
+    padding: 50px 500px;
+
+    h2{
+        text-align: center;
+        width: 100%;
+    }
+}
+
+
+/* 各機能ブロック */
+.feature-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 120px;
+    position: relative;
+}
+
+
+/* スマホ画像 */
+.feature-phones img {
+    z-index: 98;
+    width: 220px;
+    height: auto;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.feature-phones{
+    z-index: 98;
+
+}
+
+.bg{
+    z-index: 1;
+    margin: 0 auto;
+    position: absolute;
+    top: 50; /* 必要に応じて調整 */
+    left: 50%;
+    transform: translateX(-50%);    
+
+
+    width: 1000px;
+    height: 250px;
+    background: #fefefe;
+}
+
+/* テキスト部分 */
+.feature-content {
+    color: #444C55;
+    z-index: 99;
+}
+
+
+
+.feature-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #444C55;
+}
+
+/* レスポンシブ */
+@media (max-width: 768px) {
+    .feature-phones img {
+        width: 180px;
+    }
+
+    .feature-content p {
+        font-size: 14px;
+    }
+}
+
+        .cases {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            max-width: 1200px;
+            margin: 50px auto;
+
+        }
+
+        .case {
+            text-align: center;
+            flex: 1;
+            max-width: 200px;
+            img{
+                width: 115px;
+                height: 230px;
+            }
+        }
+
+        .case-number {
+            background-color: #F7A4AE;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+
+        .case h3 {
+            color: #F7A4AE;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .case p {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* QRコードセクション */
+        .qr-section {
+            background: linear-gradient(120deg, #F7A4AE 0%, #fff9c4 100%);
+            text-align: center;
+
+        }
+
+        .qr-content {
+            display: flex; 
+            justify-content: center;
+            img{
+                margin-right: 15%;
+            }
+        }
+
+        .qr-content h2 {
+            font-size: 24px;
+            margin-bottom: 40px;
+        }
+
+        .qr-grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .qr_flex{
+            color: #fefefe;
+            margin-top: 50px;
+            margin-right: 50px;
+        }
+
+        .qr-code {
+            width: 150px;
+            height: 150px;
+            background-color: #fefefe;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* 使い方セクション */
+        .how-to {
+            padding: 80px 20px;
+            background-color: #fff;
+        }
+
+        .how-to h2 {
+            font-size: 24px;
+            margin-bottom: 60px;
+            text-align: center;
+        }
+
+        .steps {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .step {
+            text-align: center;
+            flex: 1;
+            max-width: 200px;
+            img{
+                width: 165px;
+                height: 120px;
+            }
+        }
+
+
+        .step h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #F7A4AE;
+        }
+
+        .step p {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* フッター */
+        .footer {
+            background-color: #444C55;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-inner {
+                flex-direction: column;
+                gap: 40px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .feature-row {
+                flex-direction: column !important;
+                gap: 40px;
+            }
+
+            .steps {
+                flex-direction: column;
+                gap: 40px;
+            }
+        }
